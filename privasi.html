@@ -26,7 +26,7 @@
 <main>
 <p><a href="./">&larr; NeoPaw Studio</a></p>
 <h1>Kebijakan Privasi Warung Life Simulator</h1>
-<p>Berlaku sejak 16 November 2026 (pembaruan: Masuk dengan Apple di iPhone; sebelumnya 15 November 2026: Akun Google &amp; simpanan cloud, Pindah HP, pemeriksaan pembelian)</p>
+<p>Berlaku sejak 28 November 2026 (pembaruan: Pencegahan kecurangan &amp; Aturan Main; sebelumnya 16 November 2026: Masuk dengan Apple di iPhone; 15 November 2026: Akun Google &amp; simpanan cloud, Pindah HP, pemeriksaan pembelian)</p>
 <p>Warung Life Simulator (&quot;game&quot;) dibuat oleh NeoPaw Studio. Halaman ini menjelaskan data apa saja yang terkait dengan game ini dan bagaimana data tersebut digunakan.</p>
 <p>Aturan bermain, sanksi kecurangan, dan cara meminta pengembalian dana ada di <a href="aturan.html">Aturan Main</a>.</p>
 <h2>Data yang disimpan di perangkat Anda</h2>
@@ -50,7 +50,7 @@
 <li>Jumlah pembeli yang sudah dilayani (sepanjang masa dan bulan ini)</li>
 <li>ID acak yang dibuat game untuk setiap simpanan permainan. ID ini tidak berasal dari perangkat, akun, atau ID iklan, dan tidak bisa dipakai untuk mengenali Anda</li>
 </ul>
-<p>Data dikirim terenkripsi (HTTPS) dan hanya dipakai untuk menampilkan papan peringkat. Nama warung dan jumlah pembeli dapat dilihat pemain lain. Jangan memakai nama asli, nomor telepon, atau informasi pribadi sebagai nama warung. Nama yang mengandung kata kasar ditolak otomatis, dan pemain dapat melaporkan nama yang tidak pantas; nama yang dilaporkan beberapa pemain disembunyikan dari papan. Kami tidak menjual atau membagikan data papan peringkat kepada pihak lain.</p>
+<p>Data dikirim terenkripsi (HTTPS) dan hanya dipakai untuk menampilkan papan peringkat dan memeriksa kecurangan (lihat Pencegahan kecurangan). Nama warung dan jumlah pembeli dapat dilihat pemain lain. Jangan memakai nama asli, nomor telepon, atau informasi pribadi sebagai nama warung. Nama yang mengandung kata kasar ditolak otomatis, dan pemain dapat melaporkan nama yang tidak pantas; nama yang dilaporkan beberapa pemain disembunyikan dari papan. Kami tidak menjual atau membagikan data papan peringkat kepada pihak lain.</p>
 <p>Saat menghubungi server, alamat IP perangkat Anda terlihat oleh penyedia server sebagai bagian dari koneksi internet biasa, tetapi tidak kami simpan di data papan peringkat.</p>
 <h2>Data Penggunaan Anonim</h2>
 <p>Untuk memperbaiki game (misalnya mengetahui bagian yang terlalu sulit, HP yang berat menjalankan game, dan berapa lama pemain bermain), game mengirim catatan penggunaan ke server kami (Supabase, server di Singapura):</p>
@@ -60,7 +60,7 @@
 <li>Info perangkat umum: merek/model HP, versi Android, ukuran layar, besar RAM, bahasa game, dan versi game</li>
 <li>ID acak yang dibuat game di HP Anda. ID ini tidak berasal dari IMEI, akun Google, atau ID iklan, dan tidak bisa dipakai untuk mengenali Anda</li>
 </ul>
-<p>Catatan ini tidak berisi nama, email, kontak, lokasi, atau nama warung Anda. Data dikirim terenkripsi (HTTPS), hanya dipakai NeoPaw Studio untuk analisis dan pengembangan game, tidak dijual atau dibagikan kepada pihak lain, dan dihapus otomatis setelah 180 hari. Anda dapat mematikannya kapan saja di menu Pengaturan (tombol &quot;Data anonim&quot;). Saat dimatikan, game berhenti mengirim dan data dari HP Anda yang sudah tersimpan di server ikut dihapus.</p>
+<p>Catatan ini tidak berisi nama, email, kontak, lokasi, atau nama warung Anda. Data dikirim terenkripsi (HTTPS), hanya dipakai NeoPaw Studio untuk analisis, pengembangan game, dan pencegahan kecurangan (lihat Pencegahan kecurangan), tidak dijual atau dibagikan kepada pihak lain, dan dihapus otomatis setelah 180 hari. Anda dapat mematikannya kapan saja di menu Pengaturan (tombol &quot;Data anonim&quot;). Saat dimatikan, game berhenti mengirim dan data dari HP Anda yang sudah tersimpan di server ikut dihapus.</p>
 <h2>Iklan (Unity Ads)</h2>
 <p>Game ini menampilkan iklan melalui Unity Ads (Unity Technologies) dan mitra jaringan iklannya. Untuk menampilkan iklan, mengukur kinerja iklan, dan mencegah penipuan, Unity dan mitranya dapat mengumpulkan dan memproses data secara otomatis, yaitu:</p>
 <ul>
@@ -80,6 +80,15 @@
 <li>Masuk dengan Apple dan Google tersedia di iPhone (pilihan, lihat bagian akun di atas). Anda juga dapat mencabut izin game ini kapan saja di Pengaturan iPhone &rarr; [nama Anda] &rarr; Masuk dengan Apple.</li>
 <li>Pembelian dalam game di iPhone (&quot;Tanpa Iklan&quot; dan &quot;Dukung Kami&quot;) diproses oleh Apple (App Store). NeoPaw Studio tidak menerima data kartu atau akun Apple Anda. Untuk Dukung Kami, game mengirim nomor transaksi dan jenis produk ke server kami agar kode pendukung bisa dibuat.</li>
 </ul>
+<h2 id="kecurangan">Pencegahan kecurangan</h2>
+<p>Supaya Papan Peringkat, Adu Laris, dan Pindah HP tetap adil, server kami juga memproses data berikut untuk mencegah dan menindak kecurangan:</p>
+<ul>
+<li><b>Pengenal perangkat</b>: ID acak yang dibuat game di HP Anda (lihat Data Penggunaan Anonim), dan kode yang dibentuk dari pengenal perangkat untuk aplikasi ini (Android ID di Android, pengenal vendor di iPhone) yang diacak (hash) di HP sebelum dikirim. Kami tidak mengumpulkan IMEI, nomor seri, nomor telepon, atau alamat MAC, dan pengenal ini tidak digabungkan dengan ID iklan.</li>
+<li><b>Hasil pemeriksaan keaslian dari Google Play Integrity</b> (khusus Android): apakah game berasal dari Google Play dan tidak diubah, serta apakah perangkat lolos pemeriksaan keamanan Google. Pemeriksaannya dilakukan Google; kami hanya menerima hasilnya.</li>
+<li><b>Riwayat simpanan dan angka permainan</b> yang dikirim lewat simpanan cloud, Pindah HP, Kode Warung, dan Papan Peringkat (misalnya uang, omzet, jumlah pembeli, dan hari permainan), untuk mendeteksi angka yang tidak mungkin dicapai dengan bermain biasa.</li>
+<li><b>Catatan tindakan</b>: bila terdeteksi pelanggaran <a href="aturan.html">Aturan Main</a>, pengenal perangkat dan warung dapat dicatat di daftar blokir beserta alasan dan waktunya. Uang warung sebelum disita disimpan sebagai cadangan supaya bisa dikembalikan bila terbukti salah tangkap.</li>
+</ul>
+<p>Data ini hanya dipakai untuk menjaga keadilan permainan, memeriksa keberatan pemain, dan menangani permintaan pengembalian dana, serta disimpan selama diperlukan untuk tujuan tersebut. Catatan tindakan tidak ikut terhapus saat Data anonim dimatikan, selama masih diperlukan untuk keberatan atau pengembalian dana. Anda dapat meminta pemeriksaan ulang atau penghapusan data lewat email di bawah.</p>
 <h2>Anak-anak</h2>
 <p>Game ini tidak ditujukan untuk anak di bawah 13 tahun, dan NeoPaw Studio tidak dengan sengaja mengumpulkan data pribadi anak. Jika Anda orang tua atau wali dan merasa ada masalah terkait hal ini, hubungi kami melalui email di bawah.</p>
 <h2 id="hapus-akun">Menghapus akun &amp; data</h2>
